@@ -14,3 +14,8 @@ nome
 short_name
 url
 icona
+
+Una volta personalizzato il file lo salviamo e lo carichiamo nella root del nostro sito (per esempio con un client tipo FileZilla).
+Ultimo step: dobbiamo modificare la header del nostro sito per aggiungere la seguente riga, che serve a caricare il nostro file appena creato:
+
+<link rel="manifest" href="/manifest.json">
